@@ -32,11 +32,6 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   useEffect(() => {
     document.documentElement.lang = language;
     document.documentElement.dir = isRtl ? 'rtl' : 'ltr';
-    if (language === 'en') {
-      document.title = 'Riwa Alfan Diving | Capt. Fahad Al-Huwaimli - Jeddah PADI';
-    } else {
-      document.title = 'رواء الفن للغوص (Riwa Alfan) | كابتن فهد الهويملي - جدة PADI';
-    }
   }, [language, isRtl]);
 
   return (

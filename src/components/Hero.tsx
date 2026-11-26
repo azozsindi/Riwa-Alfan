@@ -183,8 +183,8 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking, onExploreCourses }) =
                     src={redSeaHeroImg}
                     alt={
                       isRtl
-                        ? 'تجربة الغوص واستكشاف الشعاب المرجانية في البحر الأحمر بجدة - رواء الفن'
-                        : 'Scuba diving coral reefs in the Red Sea off Jeddah - Riwa Alfan'
+                        ? 'دورات الغوص PADI وتعليم السباحة واستكشاف الشعاب المرجانية في البحر الأحمر بجدة - رواء الفن'
+                        : 'PADI scuba diving courses, swimming training, and Red Sea coral reefs in Jeddah - Riwa Alfan'
                     }
                     className="w-full h-full object-cover object-center"
                   />

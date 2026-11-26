@@ -2,7 +2,7 @@ export const UI_TRANSLATIONS = {
   ar: {
     // Header & Nav
     brandName: "رواء الفن",
-    brandSubtitle: "مركز دورات تدريب الغوص المعتمدة PADI · جدة",
+    brandSubtitle: "مركز دورات الغوص المعتمدة PADI وتدريب السباحة · جدة",
     navHome: "الرئيسية",
     navInstructor: "عن المدرب",
     navCourses: "الدورات التدريبية",
@@ -18,7 +18,7 @@ export const UI_TRANSLATIONS = {
     heroLocation: "جدة فقط (عروس البحر الأحمر)",
     heroHeadlinePart1: "اكتشف أسرار عالم الغوص في ",
     heroHeadlineHighlight: "البحر الأحمر",
-    heroSubhead: "رحلتك من الصفر وحتى الاحتراف في رواء الفن للغوص بجدة. تدريب شخصي صبور بأعلى معايير السلامة العالمية، دورات PADI المعتمدة، ورحلات بحرية دورية لاستكشاف أجمل شِعاب وحطام سفن جدة التاريخية.",
+    heroSubhead: "رحلتك من الصفر وحتى الاحتراف في رواء الفن للغوص والسباحة بجدة. تدريب شخصي صبور لتعليم السباحة وتأهيل المبتدئين في مسابح خاصة، دورات غوص PADI المعتمدة بأعلى معايير السلامة العالمية، ورحلات بحرية لاستكشاف أجمل شِعاب وحطام البحر الأحمر.",
     heroCtaBook: "احجز موعد أو استشارة مجانية",
     heroCtaCourses: "تصفح برامج الدورات",
     statDivesNumber: "1,450+",
@@ -202,11 +202,11 @@ export const UI_TRANSLATIONS = {
     errPhone: "يرجى إدخال رقم جوال أو واتساب صحيح للتواصل",
 
     // Footer
-    footerBio: "رواء الفن للغوص (Riwa Alfan Diving) بجدة — مركز متخصص في دورات الغوص المعتمدة من منظمة PADI والرحلات البحرية في البحر الأحمر بأعلى معايير السلامة الدولية.",
+    footerBio: "رواء الفن للغوص والسباحة بجدة — مركز متخصص في دورات الغوص المعتمدة من منظمة PADI، تعليم وتدريب السباحة وتأهيل المبتدئين في مسابح خاصة، والرحلات البحرية في البحر الأحمر.",
     footerQuickLinks: "روابط سريعة",
     footerDisclaimerTitle: "إخلاء مسؤولية ومعايير السلامة",
     footerDisclaimerText: "رياضة الغوص بمعدات التنفس تحت الماء (Scuba Diving) تتطلب تدريباً وتأهيلاً رسمياً وحصولاً على شهادة معتمدة من منظمة دولية معترف بها. الحاسبات المعروضة هنا هي أدوات مساعدة وتثقيفية ولا تغني عن حاسوب الغوص المعتمد وخطة الغوص الرسمية.",
-    footerCopyright: `جميع الحقوق محفوظة © ${new Date().getFullYear()} رواء الفن للغوص (Riwa Alfan) · دورات PADI بجدة`,
+    footerCopyright: `جميع الحقوق محفوظة © ${new Date().getFullYear()} رواء الفن للغوص والسباحة (Riwa Alfan) · دورات PADI بجدة`,
     footerCountry: "المملكة العربية السعودية · جدة فقط"
   },
 
@@ -229,7 +229,7 @@ export const UI_TRANSLATIONS = {
     heroLocation: "Jeddah Exclusively (Bride of the Red Sea)",
     heroHeadlinePart1: "Discover the Secrets of Diving in the ",
     heroHeadlineHighlight: "Red Sea",
-    heroSubhead: "Your journey from beginner to certified dive professional at Riwa Alfan Diving in Jeddah. Combining patient coaching, top-tier international safety standards, accredited PADI certifications, and regular Jeddah boat expeditions.",
+    heroSubhead: "Your journey from beginner to certified diver at Riwa Alfan Diving & Swimming in Jeddah. Patient personalized swimming and water-confidence training in private pools, accredited PADI scuba diving courses, and Red Sea boat expeditions.",
     heroCtaBook: "Book Free Consultation / Course",
     heroCtaCourses: "Explore Courses",
     statDivesNumber: "1,450+",
@@ -413,11 +413,11 @@ export const UI_TRANSLATIONS = {
     errPhone: "Please enter a valid mobile / WhatsApp number",
 
     // Footer
-    footerBio: "Riwa Alfan Diving in Jeddah — a dedicated PADI scuba diving training center offering certified courses and Red Sea boat trips with the highest international safety standards.",
+    footerBio: "Riwa Alfan Diving & Swimming in Jeddah — a dedicated PADI scuba diving and swimming training center offering certified courses, beginner water-confidence pool sessions, and Red Sea boat trips.",
     footerQuickLinks: "Quick Navigation",
     footerDisclaimerTitle: "Safety & Medical Disclaimer",
     footerDisclaimerText: "Scuba diving requires formal training, health fitness, and international certification from an accredited agency. The calculators and tools provided on this portal are educational aids and do not replace certified dive computers and official dive tables.",
-    footerCopyright: `All rights reserved © ${new Date().getFullYear()} Riwa Alfan Diving · PADI Courses in Jeddah`,
+    footerCopyright: `All rights reserved © ${new Date().getFullYear()} Riwa Alfan Diving & Swimming · PADI Courses in Jeddah`,
     footerCountry: "Kingdom of Saudi Arabia · Jeddah Only"
   }
 };

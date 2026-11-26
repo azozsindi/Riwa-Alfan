@@ -27,12 +27,12 @@ export const Footer: React.FC<FooterProps> = ({
 
   const brandName = language === 'ar' ? config.brand.centerNameAr : config.brand.centerNameEn;
   const brandSub = language === 'ar' 
-    ? (config.brand.subtitleAr || 'دورات تدريب الغوص المعتمدة · كابتن فهد الهويملي PADI')
-    : (config.brand.subtitleEn || 'Certified PADI Diving Training · Capt. Fahad Al-Huwaimli');
+    ? (config.brand.subtitleAr || 'مركز دورات الغوص المعتمدة PADI وتدريب السباحة · جدة')
+    : (config.brand.subtitleEn || 'Certified PADI Scuba Diving & Swimming Training · Jeddah');
 
   const brandBio = language === 'ar'
-    ? (config.brand.bioAr || 'رواء الفن للغوص (Riwa Alfan Diving) بجدة بقيادة كابتن فهد الهويملي (PADI). نلتزم بأعلى معايير السلامة المهنية لحماية وتأهيل الغواصين واستكشاف جمال البحر الأحمر.')
-    : (config.brand.bioEn || 'Riwa Alfan Diving in Jeddah led by Captain Fahad Al-Huwaimli (PADI). Committed to the highest professional safety standards for diver training and exploring the Red Sea.');
+    ? (config.brand.bioAr || 'رواء الفن للغوص والسباحة بجدة — مركز متخصص في دورات الغوص المعتمدة من منظمة PADI، تعليم وتدريب السباحة وتأهيل المبتدئين في مسابح خاصة، والرحلات البحرية في البحر الأحمر.')
+    : (config.brand.bioEn || 'Riwa Alfan Diving & Swimming in Jeddah — a dedicated PADI scuba diving and swimming training center offering certified courses, beginner pool sessions, and Red Sea boat trips.');
 
   // Partner logos & accreditation list (filter out removed Saudi Business & Freelance, ensure EFR exists)
   const rawPartners = (config.trustBadges?.partnerLogos && config.trustBadges.partnerLogos.length > 0)
@@ -361,7 +361,7 @@ export const Footer: React.FC<FooterProps> = ({
           <div className="flex flex-wrap items-center gap-3">
             <span>
               {language === 'ar'
-                ? (config.trustBadges?.copyrightTextAr || `جميع الحقوق محفوظة © ${new Date().getFullYear()} رواء الفن للغوص (Riwa Alfan) · كابتن فهد الهويملي PADI`)
+                ? (config.trustBadges?.copyrightTextAr || `جميع الحقوق محفوظة © ${new Date().getFullYear()} رواء الفن للغوص والسباحة (Riwa Alfan) · دورات PADI بجدة`)
                 : (config.trustBadges?.copyrightTextEn || t.footerCopyright)}
             </span>
           </div>

@@ -44,14 +44,14 @@ export function useSeoSync(config: SiteConfig, language: Lang, isAdmin: boolean)
     const title = isAdmin
       ? `${isAr ? 'لوحة الإدارة' : 'Admin Dashboard'} | ${isAr ? brandNameAr : brandNameEn}`
       : isAr
-      ? `${brandNameAr} للغوص (${brandNameEn}) | دورات PADI وتجربة الغوص بجدة`
-      : `${brandNameEn} Diving | PADI Scuba Courses & Trips in Jeddah`;
+      ? `${brandNameAr} للغوص والسباحة | دورات غوص PADI وتعليم السباحة بجدة`
+      : `${brandNameEn} | Scuba Diving PADI & Swimming Training in Jeddah`;
 
     const description = isAdmin
-      ? `لوحة التحكم الإدارية لمركز ${brandNameAr} للغوص بجدة.`
+      ? `لوحة التحكم الإدارية لمركز ${brandNameAr} للغوص والسباحة بجدة.`
       : isAr
-      ? `${brandNameAr} للغوص في ${locationAr}: احجز تجربة الغوص للمبتدئين، دورات PADI المعتمدة (المياه المفتوحة والمتقدمة)، التدريب النسائي الخاص، ورحلات البحر الأحمر.`
-      : `${brandNameEn} Diving in ${locationEn}: Book Discover Scuba Diving, PADI Open Water & Advanced courses, private ladies training, and Red Sea boat trips.`;
+      ? `${brandNameAr} في ${locationAr}: دورات الغوص المعتمدة PADI، تجربة الغوص للمبتدئين، وتعليم وتدريب السباحة للرجال والنساء في مسابح خاصة ورحلات البحر الأحمر.`
+      : `${brandNameEn} in ${locationEn}: Certified PADI scuba diving courses, Discover Scuba, and swimming training for men & women in private pools and the Red Sea.`;
 
     document.title = title;
     upsertMeta('name', 'description', description);
@@ -59,10 +59,10 @@ export function useSeoSync(config: SiteConfig, language: Lang, isAdmin: boolean)
       'name',
       'keywords',
       isAr
-        ? `${brandNameAr}, ${brandNameAr} للغوص, مركز ${brandNameAr} للغوص, ${brandNameEn}, ${brandNameEn} Diving, تجربة الغوص جدة, دورات غوص جدة, دورات PADI جدة, غواص المياه المفتوحة, تدريب غوص نسائي جدة, غوص أبحر الشمالية, رحلات غوص البحر الأحمر`
-        : `${brandNameEn}, ${brandNameEn} Diving, scuba diving Jeddah, PADI courses Jeddah, Discover Scuba Diving Jeddah, Open Water Diver Jeddah, Red Sea diving Obhur`
+        ? `${brandNameAr}, ${brandNameAr} للغوص والسباحة, ${brandNameAr} للغوص, تعليم السباحة جدة, تدريب السباحة جدة, دورات سباحة جدة, تعليم سباحة نسائي جدة, تعليم السباحة للكبار جدة, كسر حاجز الخوف من الماء, دورات غوص جدة, تعليم الغوص جدة, تجربة الغوص جدة, دورات PADI جدة, غواص المياه المفتوحة, تدريب غوص نسائي جدة, غوص أبحر الشمالية, رحلات غوص البحر الأحمر, ${brandNameEn}, scuba diving Jeddah, swimming lessons Jeddah`
+        : `${brandNameEn}, ${brandNameEn} Diving & Swimming, scuba diving Jeddah, swimming lessons Jeddah, swimming training Jeddah, PADI courses Jeddah, Discover Scuba Diving Jeddah, Open Water Diver Jeddah, Red Sea diving Obhur`
     );
-    upsertMeta('name', 'author', `${brandNameAr} للغوص - ${brandNameEn} Diving`);
+    upsertMeta('name', 'author', `${brandNameAr} للغوص والسباحة - ${brandNameEn}`);
     upsertMeta(
       'name',
       'robots',
@@ -120,6 +120,22 @@ export function useSeoSync(config: SiteConfig, language: Lang, isAdmin: boolean)
       };
     });
 
+    offerCatalogItems.push({
+      '@type': 'Offer',
+      availability: 'https://schema.org/InStock',
+      url: `${origin}/#courses`,
+      itemOffered: {
+        '@type': 'Service',
+        name: isAr
+          ? 'تعليم وتدريب السباحة وتأهيل المبتدئين في جدة'
+          : 'Swimming Lessons & Water Confidence Training in Jeddah',
+        description: isAr
+          ? 'تدريب عملي صبور لتعليم السباحة، إتقان الطفو والتنفس في الماء، وكسر حاجز الخوف من الماء في مسابح تدريبية خاصة بجدة للرجال والنساء.'
+          : 'Patient swimming lessons, floating, water confidence, and beginner training in private pools in Jeddah for men and women.',
+        provider: { '@id': `${origin}/#organization` },
+      },
+    });
+
     if (config.femaleInstructor?.enabled !== false) {
       offerCatalogItems.push({
         '@type': 'Offer',
@@ -128,11 +144,11 @@ export function useSeoSync(config: SiteConfig, language: Lang, isAdmin: boolean)
         itemOffered: {
           '@type': 'Service',
           name: isAr
-            ? 'القسم النسائي لتدريب الغوص في جدة'
-            : "Private Women's Diving Training in Jeddah",
+            ? 'القسم النسائي لتدريب الغوص والسباحة في جدة'
+            : "Private Women's Diving & Swimming Training in Jeddah",
           description: isAr
-            ? config.femaleInstructor?.bioAr || 'برامج تدريب غوص نسائية بإشراف مدربات PADI معتمدات في مسابح خاصة مغلقة بجدة.'
-            : config.femaleInstructor?.bioEn || 'Private women scuba courses by certified female PADI instructors in Jeddah.',
+            ? config.femaleInstructor?.bioAr || 'برامج تدريب غوص وسباحة نسائية بإشراف مدربات PADI معتمدات في مسابح خاصة مغلقة بجدة.'
+            : config.femaleInstructor?.bioEn || 'Private women scuba and swimming courses by certified female PADI instructors in Jeddah.',
           provider: { '@id': `${origin}/#organization` },
         },
       });
@@ -146,7 +162,7 @@ export function useSeoSync(config: SiteConfig, language: Lang, isAdmin: boolean)
         description: course.summary[language],
         provider: {
           '@type': 'Organization',
-          name: `${brandNameAr} للغوص - ${brandNameEn}`,
+          name: `${brandNameAr} للغوص والسباحة - ${brandNameEn}`,
           sameAs: origin,
         },
         ...(numericPrice
@@ -170,7 +186,13 @@ export function useSeoSync(config: SiteConfig, language: Lang, isAdmin: boolean)
           '@id': `${origin}/#website`,
           url: `${origin}/`,
           name: brandNameAr,
-          alternateName: [`${brandNameAr} للغوص`, `مركز ${brandNameAr} للغوص`, brandNameEn, `${brandNameEn} Diving`],
+          alternateName: [
+            `${brandNameAr} للغوص والسباحة`,
+            `${brandNameAr} للغوص`,
+            `مركز ${brandNameAr} للغوص والسباحة`,
+            brandNameEn,
+            `${brandNameEn} Diving & Swimming`,
+          ],
           inLanguage: ['ar', 'en'],
           publisher: { '@id': `${origin}/#organization` },
         },
@@ -193,10 +215,28 @@ export function useSeoSync(config: SiteConfig, language: Lang, isAdmin: boolean)
         {
           '@type': ['SportsActivityLocation', 'LocalBusiness'],
           '@id': `${origin}/#organization`,
-          name: `${brandNameAr} للغوص`,
-          alternateName: [brandNameAr, `مركز ${brandNameAr} للغوص`, brandNameEn, `${brandNameEn} Diving`],
+          name: `${brandNameAr} للغوص والسباحة`,
+          alternateName: [
+            brandNameAr,
+            `${brandNameAr} للغوص`,
+            `مركز ${brandNameAr} للغوص والسباحة`,
+            brandNameEn,
+            `${brandNameEn} Diving & Swimming`,
+          ],
           url: `${origin}/`,
           description,
+          knowsAbout: [
+            'تعليم الغوص',
+            'دورات الغوص PADI',
+            'تجربة الغوص في جدة',
+            'تعليم السباحة',
+            'تدريب السباحة للمبتدئين',
+            'تعليم السباحة للرجال والنساء في جدة',
+            'كسر حاجز الخوف من الماء والطفو',
+            'غوص البحر الأحمر',
+            'Scuba Diving Jeddah',
+            'Swimming Lessons Jeddah',
+          ],
           logo: {
             '@type': 'ImageObject',
             url: logoImage,
@@ -242,7 +282,9 @@ export function useSeoSync(config: SiteConfig, language: Lang, isAdmin: boolean)
           ...(socialUrls.length > 0 ? { sameAs: socialUrls } : {}),
           hasOfferCatalog: {
             '@type': 'OfferCatalog',
-            name: isAr ? `برامج ودورات الغوص المعتمدة في ${brandNameAr} بجدة` : `Certified PADI Diving Programs at ${brandNameEn} Jeddah`,
+            name: isAr
+              ? `برامج ودورات الغوص والسباحة في ${brandNameAr} بجدة`
+              : `Certified PADI Diving & Swimming Programs at ${brandNameEn} Jeddah`,
             itemListElement: offerCatalogItems,
           },
         },
